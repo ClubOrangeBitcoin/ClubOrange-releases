@@ -10,6 +10,11 @@ Get the latest version of ClubOrange here:
 
 > This link always points to the newest public release.
 
+## [4.4.9]
+- Added Recent searches
+- Improved Wallet Seed persistence across app reinstalls
+- STACK FRIENDS WHO STACK SATS
+
 ## [4.4.7]
 - fixed cashapp bug for bitcoin purchases
 - STACK FRIENDS WHO STACK SATS
