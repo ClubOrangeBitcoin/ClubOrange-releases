@@ -10,6 +10,10 @@ Get the latest version of ClubOrange here:
 
 > This link always points to the newest public release.
 
+## [4.5.1]
+- Zaps sent to a group chat trigger a notification within the chat.
+- STACK FRIENDS WHO STACK SATS
+
 ## [4.4.9]
 - Added Recent searches
 - Improved Wallet Seed persistence across app reinstalls
