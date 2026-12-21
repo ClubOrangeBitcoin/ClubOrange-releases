@@ -10,6 +10,13 @@ Get the latest version of ClubOrange here:
 
 > This link always points to the newest public release.
 
+## [4.5.2]
+- Added Paid Group Chats.
+- Added a live dot to events in progress.
+- Improved the wallet replacement message to help prevent mistakes.
+- Simplified group chat creation.
+- STACK FRIENDS WHO STACK SATS
+
 ## [4.5.1]
 - Zaps sent to a group chat trigger a notification within the chat.
 - STACK FRIENDS WHO STACK SATS
