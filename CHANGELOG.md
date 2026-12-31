@@ -10,6 +10,9 @@ Get the latest version of ClubOrange here:
 
 > This link always points to the newest public release.
 
+## [4.5.3]
+- Fixed an issue with uploading certain images in chat.
+
 ## [4.5.2]
 - Added Paid Group Chats.
 - Added a live dot to events in progress.
